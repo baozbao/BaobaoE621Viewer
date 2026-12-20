@@ -4,6 +4,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'core/theme/app_theme.dart';
 import 'core/routing/app_router.dart';
 import 'core/widgets/no_overscroll_behavior.dart';
+import 'core/widgets/age_gate.dart';
 import 'core/network/platform_proxy.dart';
 import 'features/settings/providers/settings_provider.dart';
 
@@ -47,6 +48,9 @@ class MyApp extends ConsumerWidget {
       // 全局取消越界拉伸/光晕（见 NoOverscrollBehavior）。
       scrollBehavior: const NoOverscrollBehavior(),
       routerConfig: router,
+      // 放在路由器外层：未确认 18+ 前内容不可交互，主题仍跟随设置。
+      builder: (context, child) =>
+          AgeGate(child: child ?? const SizedBox.shrink()),
       debugShowCheckedModeBanner: false,
     );
   }

@@ -6,7 +6,7 @@
   <p>
     <img src="https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&amp;logoColor=white" alt="Flutter" />
     <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&amp;logoColor=white" alt="Android 7.0+" />
-    <img src="https://img.shields.io/badge/tests-226%20passed-brightgreen" alt="226 tests passed" />
+    <img src="https://img.shields.io/badge/tests-233%20passed-brightgreen" alt="233 tests passed" />
     <img src="https://img.shields.io/badge/status-beta-orange" alt="Beta" />
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License" /></a>
   </p>
@@ -33,6 +33,7 @@
 
 ## 功能
 
+- **启动年龄确认** — 首次启动显示 18+ 内容提示与年龄确认；未确认前内容被遮罩并阻止交互，可勾选“记住我的选择”跳过下次启动。
 - **e621 / e926 双内容源** — 在设置中一键切换完整内容或仅 Safe 内容；切换后立即刷新浏览和下载列表，不混用旧站结果。
 - **搜索与筛选** — 支持关键词搜索、排序（高分 / 收藏 / 最新 / 热度 / 随机）、评级与媒体类型筛选；搜索历史可点击恢复完整条件。
 - **浏览体验** — 瀑布流 / 等高网格两种布局，无限滚动 / 分页两种模式；每页数量、缩略图高度与列数可调；列表按帖子 ID 去重，追加失败可原地重试。
@@ -53,7 +54,7 @@
 | 网络 / 缓存 | Dio · cached_network_image |
 | 媒体 | video_player · chewie |
 | 存储 | shared_preferences · path_provider · gal |
-| 测试 | flutter_test · 29 个测试文件 · 226 项回归测试 |
+| 测试 | flutter_test · 29 个测试文件 · 233 项回归测试 |
 
 ## 快速开始
 
