@@ -23,4 +23,5 @@ class PrefKeys {
   static const downloadWorksPerRow = 'download_works_per_row';
   static const downloadPageSize = 'download_page_size';
   static const autoSearchOnTagReturn = 'auto_search_on_tag_return';
+  static const ageGateConfirmed = 'age_gate_confirmed';
 }
